@@ -23,7 +23,8 @@ Uma página única em formato de storytelling, em tons de terra (terracota, arei
 
 - `assets/og-jully.jpg` é a imagem que aparece quando o link é colado no WhatsApp, Instagram ou Facebook.
 - Ícones (beija-flor em aquarela): `favicon.ico` (16, 32 e 48 px) e `favicon-96.png` para a aba, `apple-touch-icon.png` (tela inicial do iPhone), `icon-192.png` e `icon-512.png` com `site.webmanifest` (Android).
-- O endereço usado nas tags é `https://jully-amorim.vercel.app/`. Ao trocar para um domínio próprio, substitua esse endereço no `index.html` (busque por `vercel.app`).
+- `robots.txt` e `sitemap.xml` avisam o Google sobre o site; envie o sitemap no Google Search Console.
+- O endereço usado nas tags é `https://jully-amorim.vercel.app/`. Ao trocar para um domínio próprio, substitua esse endereço no `index.html`, no `robots.txt` e no `sitemap.xml` (busque por `vercel.app`).
 
 ## Mapa do consultório
 
