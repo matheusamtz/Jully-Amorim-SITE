@@ -150,7 +150,7 @@ em .w { padding-right: .06em; margin-right: -.06em; }
 .hero-foto { position: relative; margin: 0; width: clamp(220px, min(27vw, calc((100svh - 420px) * .8)), 370px); isolation: isolate; }
 .moldura-linha { position: absolute; z-index: -1; inset: -10px -10px 10px 10px; border: 1px solid rgba(162,84,58,.45); border-radius: 999px 999px 26px 26px; pointer-events: none; }
 .hero-foto::after { content: ""; position: absolute; z-index: -2; inset: 8% -38% -6%; border-radius: 50%; background: radial-gradient(closest-side, rgba(214,170,140,.5), rgba(189,196,165,.22) 60%, rgba(189,196,165,0)); filter: blur(10px); }
-.arco { position: relative; aspect-ratio: 4 / 5; border-radius: 999px 999px 26px 26px; overflow: hidden; transform-origin: 50% 45%; background: #8e5236; box-shadow: 0 40px 70px -40px rgba(58,32,20,.55); }
+.arco { position: relative; aspect-ratio: 4 / 5; border-radius: 999px 999px 26px 26px; overflow: hidden; background: #8e5236; box-shadow: 0 40px 70px -40px rgba(58,32,20,.55); }
 .arco img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; transition: scale .9s var(--ease); }
 @media (hover: hover) and (pointer: fine) { .hero-foto:hover .arco img { scale: 1.025; } }
 .abertura .sub { max-width: 38ch; color: var(--fg2); font-size: clamp(16px, 1.45vw, 19px); font-weight: 300; line-height: 1.55; text-wrap: balance; }
@@ -834,15 +834,7 @@ html.cine .passo.viva .broto { transform: scale(1) rotate(0deg); }
       G.to(['#heroConteudo .sub', '.dica'], { opacity: 1, y: 0, duration: 1.1, ease: 'power3.out', stagger: .12, delay: 1.0 });
     };
     $$('.ramo-c').forEach(function (r) { G.to(r, { y: +r.getAttribute('data-y'), rotate: +r.getAttribute('data-rot'), ease: 'none', scrollTrigger: { start: 0, end: 'max', scrub: 1.6 } }); });
-    // Para além das molduras: ao rolar, a foto deixa o arco e cresce além do contorno, que fica para trás
-    (function () {
-      var celular = window.matchMedia('(max-width: 700px)').matches;
-      var tl = G.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: '.abertura', start: 'top top', end: 'bottom top', scrub: .5 } });
-      tl.fromTo('#heroFoto .arco', { scale: 1, y: 0, borderRadius: '190px 190px 26px 26px' }, { scale: celular ? 1.24 : 1.5, y: function () { return celular ? 0 : innerHeight * .3; }, borderRadius: '24px 24px 24px 24px', duration: 1 }, 0)
-        .fromTo('#heroFoto .moldura-linha', { scale: 1, opacity: 1 }, { scale: .84, opacity: 0, duration: .7 }, 0)
-        .fromTo('.hero-tit', { opacity: 1, y: 0 }, { opacity: 0, y: -50, duration: .45 }, 0)
-        .fromTo('.hero-pe', { opacity: 1, y: 0 }, { opacity: 0, y: 40, duration: .35 }, 0);
-    })();
+    G.to('#heroConteudo', { yPercent: -10, opacity: .3, ease: 'none', scrollTrigger: { trigger: '.abertura', start: 'top top', end: 'bottom top', scrub: true } });
 
     // O peso: frase acende, bilhetes caem e assentam, seta e sublinhado se desenham
     ST.create({ trigger: '#frase', start: 'top 80%', once: true, onEnter: function () {
