@@ -385,6 +385,12 @@ html.cine .passo.viva .broto { transform: scale(1) rotate(0deg); }
 .mapa-cartao strong { font-family: var(--f-titulo); font-weight: 400; font-size: 26px; line-height: 1.1; }
 .mapa-cartao span { font-size: 14px; color: var(--fg2); }
 .mapa-cartao em { font-style: normal; font-size: 14.5px; border-bottom: 1px solid currentColor; padding-bottom: 2px; margin-top: 4px; }
+.canal-wa { text-decoration: none; color: inherit; cursor: pointer; border-radius: 6px; -webkit-tap-highlight-color: transparent; }
+.canal-wa .v { user-select: auto; transition: color .25s var(--ease); }
+.canal-wa .acao { display: inline-flex; align-items: center; gap: 8px; }
+.canal-wa .acao svg { transition: transform .3s var(--ease); }
+.canal-wa:active .acao { scale: .97; }
+@media (hover: hover) and (pointer: fine) { .canal-wa:hover .v, .canal-wa:hover .acao { color: var(--acento); } .canal-wa:hover .acao svg { transform: translateX(4px); } }
 .canal .acao { font-size: 14.5px; letter-spacing: .01em; color: var(--fg); background: none; border: 0; border-bottom: 1px solid currentColor; cursor: pointer; font-family: inherit; text-decoration: none; padding: 0 0 3px; white-space: nowrap; }
 @media (max-width: 900px) {
   .encontro .grade, .abordagem .grade, .arte .grade, .contato .grade { grid-template-columns: 1fr; }
@@ -657,7 +663,7 @@ html.cine .passo.viva .broto { transform: scale(1) rotate(0deg); }
       <div>
         <h2 data-split>Quando sentir que é hora, <em>vamos conversar</em>.</h2>
         <p class="intro rv">Mande uma mensagem pelo WhatsApp, do jeito que der. A Jully responde para tirar dúvidas e combinar o primeiro encontro, online ou no consultório.</p>
-        <div class="canal rv"><div><small>WhatsApp</small><span class="v" id="numero">(61) 98550-3200</span></div><button class="acao" type="button" id="copiarNumero">Copiar</button></div>
+        <a class="canal canal-wa rv" href="https://wa.me/556185503200?text=Ol%C3%A1%2C%20Jully%21%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener" aria-label="Conversar com a Jully no WhatsApp, (61) 98550-3200"><div><small>WhatsApp</small><span class="v">(61) 98550-3200</span></div><span class="acao">Conversar <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
         <div class="canal rv"><div><small>Instagram</small><span class="v">@jullypsiquearte</span></div><a class="acao" href="https://www.instagram.com/jullypsiquearte/" target="_blank" rel="noopener">Abrir</a></div>
         <div class="canal rv"><div><small>Consultório</small><span class="v">Arkamatra – Saúde Integral, Asa Norte</span></div><a class="acao" href="https://www.google.com/maps/search/?api=1&amp;query=Arkamatra%20Sa%C3%BAde%20Integral%20Bras%C3%ADlia" target="_blank" rel="noopener">Rota</a></div>
         <a class="btn btn-cheio enviar rv" href="https://wa.me/556185503200?text=Ol%C3%A1%2C%20Jully%21%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Conversar no WhatsApp</a>
@@ -1085,13 +1091,6 @@ html.cine .passo.viva .broto { transform: scale(1) rotate(0deg); }
     box.appendChild(f);
   })();
 
-  /* ---------- Copiar número ---------- */
-  var botaoNum = $('#copiarNumero');
-  botaoNum.addEventListener('click', function () {
-    function ok() { botaoNum.textContent = 'Copiado'; setTimeout(function () { botaoNum.textContent = 'Copiar'; }, 2000); }
-    function falha() { var r = document.createRange(); r.selectNodeContents($('#numero')); var sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); }
-    try { navigator.clipboard.writeText('(61) 98550-3200').then(ok, falha); } catch (e) { falha(); }
-  });
 })();
 </script>
 
