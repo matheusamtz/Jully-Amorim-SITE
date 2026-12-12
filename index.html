@@ -94,7 +94,7 @@ em .w { padding-right: .06em; margin-right: -.06em; }
 .r4 .ramo-r { --r: rotate(115deg); }
 .r5 { bottom: 4%; left: -5%; width: clamp(120px, 13vw, 200px); opacity: .62; }
 .r5 .ramo-r { --r: rotate(-85deg); }
-.r6 { top: -5%; right: 20%; width: clamp(100px, 10vw, 160px); opacity: .55; }
+.r6 { display: none; }
 .r6 .ramo-r { --r: rotate(155deg) scaleX(-1); }
 .cai { position: absolute; top: 0; left: 0; width: 30px; height: 21px; will-change: transform; }
 @media (max-width: 700px) { .r4, .r5, .r6 { display: none; } .r1, .r2 { opacity: .85; } .r3 { opacity: .55; } .cai:nth-child(n+11) { display: none; } }
@@ -122,7 +122,6 @@ em .w { padding-right: .06em; margin-right: -.06em; }
 .topo nav a.lk::after { content: ""; position: absolute; left: 0; right: 0; bottom: -4px; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: right; transition: transform .45s var(--ease); }
 .topo nav a.lk:hover { color: var(--fg); }
 .topo nav a.lk:hover::after { transform: scaleX(1); transform-origin: left; }
-.topo .btn { padding: 11px 22px; font-size: 14.5px; }
 .topo.rolou { background: color-mix(in srgb, var(--bg) 95%, transparent); box-shadow: 0 1px 0 var(--fio); }
 @media (max-width: 820px) { .topo nav a.lk { display: none; } .topo .marca .assinatura { width: 108px; } }
 
@@ -425,7 +424,6 @@ html.cine .passo.viva .broto { transform: scale(1) rotate(0deg); }
       <a class="lk" href="#abordagem">Abordagem</a>
       <a class="lk" href="#arte">Arteterapia</a>
       <a class="lk" href="#atendimentos">Atendimentos</a>
-      <a class="btn btn-cheio" href="#contato">Agendar</a>
     </nav>
   </div>
 </header>
