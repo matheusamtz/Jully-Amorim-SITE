@@ -2,7 +2,7 @@
 
 Site da psicóloga Jullyannie (Jully) Amorim, CRP 01/18359, Brasília.
 
-Uma página única em formato de storytelling, em tons de terra (terracota, areia, ocre e eucalipto): abertura com retrato, o encontro, a abordagem, "o peso", citação de Nise da Silveira, arteterapia, para quem é este espaço e como começa, até o formulário de agendamento, que abre o WhatsApp com a mensagem pronta, e o mapa do consultório.
+Uma página única em formato de storytelling, em tons de terra (terracota, areia, ocre e eucalipto): abertura com retrato, o encontro, a abordagem, "o peso", citação de Nise da Silveira, arteterapia, para quem é este espaço e como começa, até o contato pelo WhatsApp e o mapa do consultório.
 
 ## Arquivos
 
@@ -22,14 +22,6 @@ Uma página única em formato de storytelling, em tons de terra (terracota, arei
 ## Mapa do consultório
 
 No domínio próprio (ou no GitHub Pages) o mapa do Google aparece embutido na seção de contato. Em pré-visualizações que bloqueiam iframes externos, fica no lugar um cartão com o link para o Google Maps.
-
-## Guardar os contatos em uma planilha
-
-Hoje o formulário envia tudo pelo WhatsApp. Para também salvar cada contato, crie um endpoint (Formspree ou Google Apps Script ligado a uma planilha) e preencha a variável no `index.html`:
-
-```js
-var LEAD_ENDPOINT = 'https://...';
-```
 
 ## Dependências externas
 

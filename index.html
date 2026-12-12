@@ -7,7 +7,7 @@
 </head>
 <body>
 <title>Jully Amorim Psicologia</title>
-<meta name="claude:search" content="Site de uma psicóloga clínica em Brasília, com atendimento online e presencial para adolescentes e adultos. Página única em rolagem, em tons de terra com ramos de eucalipto em aquarela: retrato em arco na abertura, apresentação, abordagem, citação com beija-flor, papel para pintar com aquarela, temas de atendimento e formulário que monta a mensagem no WhatsApp.">
+<meta name="claude:search" content="Site de uma psicóloga clínica em Brasília, com atendimento online e presencial para adolescentes e adultos. Página única em rolagem, em tons de terra com ramos de eucalipto em aquarela: retrato em arco na abertura, apresentação, abordagem, citação com beija-flor, papel para pintar com aquarela, temas de atendimento, contato pelo WhatsApp e mapa do consultório.">
 <script>document.documentElement.classList.add("intro-on");</script>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Jullyannie Amorim, psicóloga em Brasília. Atendimento online e presencial para adolescentes e adultos, com Gestalt-terapia, Psicanálise e arteterapia. CRP 01/18359.">
@@ -230,12 +230,6 @@ html.cine .peso:not(.desenha) .seta path, html.cine .peso:not(.desenha) .sublinh
 .encontro .texto p { color: var(--fg2); font-weight: 300; max-width: 60ch; }
 .encontro .texto p.lead { font-family: var(--f-titulo); font-style: italic; font-weight: 400; font-size: clamp(22px, 2vw, 27px); line-height: 1.3; color: var(--fg); max-width: 34ch; }
 .encontro .texto p strong { color: var(--fg); font-weight: 400; }
-.credenciais { margin: 18px 0 0; }
-.credenciais div { position: relative; display: grid; grid-template-columns: 136px 1fr; gap: 16px; padding-block: 15px; }
-.credenciais .fio { position: absolute; left: 0; right: 0; top: 0; height: 1px; background: var(--fio); transform-origin: left; }
-.credenciais dt { font-size: 14.5px; color: var(--fg2); padding-top: 1px; }
-.credenciais dd { margin: 0; color: var(--fg); font-size: 16px; }
-.credenciais .num { font-variant-numeric: tabular-nums; letter-spacing: .06em; }
 
 /* faixa de palavras */
 .corrente { padding-block: clamp(30px, 6vw, 70px); overflow: hidden; display: grid; gap: 6px; user-select: none; position: relative;
@@ -356,7 +350,10 @@ html.cine .passo.viva .broto { transform: scale(1) rotate(0deg); }
 
 /* 9 · Contato */
 .contato { padding-block: clamp(70px, 10vw, 150px); position: relative; }
-.contato .grade { display: grid; grid-template-columns: .95fr 1.05fr; gap: clamp(44px, 8vw, 120px); align-items: start; }
+.contato .grade { display: grid; grid-template-columns: .95fr 1.05fr; gap: clamp(44px, 7vw, 100px); align-items: center; }
+.contato .enviar { margin-top: 30px; }
+.lado-mapa .mapa { margin-top: 0; aspect-ratio: 5 / 6; }
+@media (max-width: 900px) { .lado-mapa .mapa { aspect-ratio: 4 / 3; } }
 .contato h2 { font-size: clamp(44px, 6.4vw, 96px); color: var(--fg); margin: 18px 0 26px; }
 .contato h2 em { color: var(--acento); }
 .contato .intro { color: var(--fg2); max-width: 42ch; margin-bottom: 40px; }
@@ -373,45 +370,6 @@ html.cine .passo.viva .broto { transform: scale(1) rotate(0deg); }
 .mapa-cartao span { font-size: 14px; color: var(--fg2); }
 .mapa-cartao em { font-style: normal; font-size: 14.5px; border-bottom: 1px solid currentColor; padding-bottom: 2px; margin-top: 4px; }
 .canal .acao { font-size: 14.5px; letter-spacing: .01em; color: var(--fg); background: none; border: 0; border-bottom: 1px solid currentColor; cursor: pointer; font-family: inherit; text-decoration: none; padding: 0 0 3px; white-space: nowrap; }
-.form { min-width: 0; display: grid; gap: 0; background: var(--papel-elev); border: 1px solid rgba(58,42,35,.09); border-radius: 24px; box-shadow: 0 34px 70px -46px rgba(58,42,35,.5); overflow: hidden; }
-.form-cab { padding: clamp(22px, 3vw, 32px) clamp(20px, 3vw, 34px) 18px; display: grid; gap: 6px; background: linear-gradient(180deg, rgba(222,186,160,.32), rgba(222,186,160,0)); }
-.form-cab h3 { font-size: clamp(28px, 2.8vw, 36px); font-weight: 400; color: #3a2a23; }
-.form-cab p { font-size: 14.5px; color: #6b5649; }
-.bloco { border: 0; margin: 0; padding: 20px clamp(20px, 3vw, 34px) 22px; border-top: 1px solid rgba(58,42,35,.09); display: grid; gap: 16px; min-width: 0; }
-.bloco legend { float: left; width: 100%; display: flex; align-items: center; gap: 10px; padding: 0; margin-bottom: 14px; font-size: 15.5px; font-weight: 500; color: #3a2a23; }
-.bloco legend + * { clear: both; }
-.bloco .n { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-size: 12.5px; font-weight: 500; background: var(--ameixa); color: var(--papel-elev); font-variant-numeric: tabular-nums; }
-.form .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-@media (max-width: 560px) { .form .duo { grid-template-columns: 1fr; } }
-.campo { display: grid; gap: 7px; min-width: 0; }
-.campo label { font-size: 13.5px; color: #6b5649; }
-.campo input, .campo textarea { width: 100%; font: inherit; font-size: 16px; color: #3a2a23; background: #f7f1e9; border: 1px solid rgba(58,42,35,.12); border-radius: 14px; padding: 14px 16px; transition: border-color .25s, background .25s, box-shadow .25s; }
-.campo textarea { min-height: 96px; resize: vertical; line-height: 1.5; }
-.campo input::placeholder, .campo textarea::placeholder { color: #7a6558; }
-.campo input:focus, .campo textarea:focus { outline: none; background: #fff; border-color: var(--ameixa); box-shadow: 0 0 0 4px rgba(162,84,58,.14); }
-.campo [aria-invalid="true"] { border-color: var(--erro-cor); background: #fbf3f2; }
-.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.pergunta { display: grid; gap: 8px; min-width: 0; }
-.pergunta .q { font-size: 13.5px; color: #6b5649; }
-.seg { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; padding: 4px; border-radius: 14px; background: #efe6da; border: 1px solid rgba(58,42,35,.07); }
-.seg-2 { grid-auto-flow: row; grid-template-columns: 1fr 1fr; }
-.trio { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-@media (max-width: 560px) { .trio { grid-template-columns: 1fr; } }
-.seg label { position: relative; min-width: 0; }
-.seg input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
-.seg span { display: grid; place-items: center; min-height: 44px; padding: 8px 10px; border-radius: 10px; font-size: 14.5px; line-height: 1.2; text-align: center; color: #5e4a3e; transition: background .3s var(--ease), color .3s, box-shadow .3s; }
-.seg label:hover span { color: #3a2a23; background: rgba(255,255,255,.55); }
-.seg input:checked + span { background: #fff; color: #3a2a23; font-weight: 500; box-shadow: 0 1px 2px rgba(58,42,35,.12), 0 4px 12px -6px rgba(58,42,35,.25); }
-.seg input:focus-visible + span { outline: 2px solid var(--ameixa); outline-offset: 1px; }
-.form-pe { display: grid; gap: 14px; padding: 20px clamp(20px, 3vw, 34px) clamp(22px, 3vw, 30px); border-top: 1px solid rgba(58,42,35,.09); background: #f8f2ea; }
-.aceite { display: flex; gap: 12px; align-items: flex-start; font-size: 14px; color: #6b5649; line-height: 1.5; cursor: pointer; }
-.aceite input { width: 19px; height: 19px; accent-color: var(--ameixa); flex: none; margin-top: 1px; }
-.erro { color: var(--erro-cor); font-size: 13.5px; }
-.erro:empty { display: none; }
-.form .enviar { width: 100%; padding: 18px 28px; font-size: 16.5px; }
-.nota { font-size: 13px; color: #6b5649; text-align: center; }
-.nota button { background: none; border: 0; padding: 0; font: inherit; color: #3a2a23; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
-.confirmacao { border-radius: 12px; background: rgba(189,196,165,.45); padding: 12px 14px; font-size: 14.5px; color: #3a2a23; }
 @media (max-width: 900px) {
   .encontro .grade, .abordagem .grade, .arte .grade, .contato .grade { grid-template-columns: 1fr; }
   .circulos { max-width: 400px; }
@@ -525,13 +483,6 @@ html.cine .passo.viva .broto { transform: scale(1) rotate(0deg); }
         <p class="rv lead">No encontro terapêutico, cada pessoa é vista e compreendida em sua singularidade.</p>
         <p class="rv"><strong>Sou Jullyannie Amorim</strong>, psicóloga clínica desde 2014. Acompanho pessoas em momentos de travessia: quando a vida convoca a olhar para si, elaborar mudanças e encontrar novas formas de se relacionar consigo e com o mundo.</p>
         <p class="rv">Meu trabalho começa pela percepção para além das molduras e pela escuta da sua história, considerando as suas relações e as marcas deixadas por elas. O processo terapêutico é construído de forma humanizada, respeitando suas necessidades e seu tempo.</p>
-        <dl class="credenciais" id="credenciais">
-          <div><span class="fio"></span><dt>Na clínica</dt><dd>Desde 2014</dd></div>
-          <div><span class="fio"></span><dt>Formação</dt><dd>Psicologia, Universidade Católica de Brasília</dd></div>
-          <div><span class="fio"></span><dt>Especialização</dt><dd>Gestalt-terapia, Instituto de Gestalt-Terapia de Brasília (IGTB)</dd></div>
-          <div><span class="fio"></span><dt>Atende</dt><dd>Adolescentes e adultos, online e presencial</dd></div>
-          <div><span class="fio"></span><dt>Registro</dt><dd class="num">CRP 01/18359</dd></div>
-        </dl>
       </div>
       </div>
     </div>
@@ -632,22 +583,22 @@ html.cine .passo.viva .broto { transform: scale(1) rotate(0deg); }
       <div class="lista-at">
         <div class="at" data-cor="232,196,176">
           <h3 class="at-h"><button type="button" class="at-cab" id="b-relacionamentos" aria-expanded="false" aria-controls="p-relacionamentos" data-cursor="abrir"><span class="nome">Relacionamentos</span><span class="mais" aria-hidden="true"></span></button></h3>
-          <div class="painel" id="p-relacionamentos" role="region" aria-labelledby="b-relacionamentos"><div class="painel-in"><div class="painel-c"><p>O medo de rejeição, abandono ou de não ser correspondido pode estar relacionado à insegurança e à dificuldade de expressar necessidades.</p><a href="#contato" data-interesse="int-terapia" data-tema="relacionamentos">Conversar sobre isso <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div></div>
+          <div class="painel" id="p-relacionamentos" role="region" aria-labelledby="b-relacionamentos"><div class="painel-in"><div class="painel-c"><p>O medo de rejeição, abandono ou de não ser correspondido pode estar relacionado à insegurança e à dificuldade de expressar necessidades.</p><a href="https://wa.me/556185503200?text=Ol%C3%A1%2C%20Jully%21%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar%20sobre%20relacionamentos." target="_blank" rel="noopener">Conversar sobre isso <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div></div>
           <span class="mancha" aria-hidden="true"></span>
         </div>
         <div class="at" data-cor="206,211,186">
           <h3 class="at-h"><button type="button" class="at-cab" id="b-autonomia" aria-expanded="false" aria-controls="p-autonomia" data-cursor="abrir"><span class="nome">Autonomia emocional</span><span class="mais" aria-hidden="true"></span></button></h3>
-          <div class="painel" id="p-autonomia" role="region" aria-labelledby="b-autonomia"><div class="painel-in"><div class="painel-c"><p>Substituir a preocupação constante de aprovação e reconhecimento pela construção de uma relação mais confiante consigo, junto a capacidade de estabelecer limites.</p><a href="#contato" data-interesse="int-terapia" data-tema="autonomia emocional">Conversar sobre isso <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div></div>
+          <div class="painel" id="p-autonomia" role="region" aria-labelledby="b-autonomia"><div class="painel-in"><div class="painel-c"><p>Substituir a preocupação constante de aprovação e reconhecimento pela construção de uma relação mais confiante consigo, junto a capacidade de estabelecer limites.</p><a href="https://wa.me/556185503200?text=Ol%C3%A1%2C%20Jully%21%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar%20sobre%20autonomia%20emocional." target="_blank" rel="noopener">Conversar sobre isso <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div></div>
           <span class="mancha" aria-hidden="true"></span>
         </div>
         <div class="at" data-cor="236,216,182">
           <h3 class="at-h"><button type="button" class="at-cab" id="b-autoestima" aria-expanded="false" aria-controls="p-autoestima" data-cursor="abrir"><span class="nome">Autoestima</span><span class="mais" aria-hidden="true"></span></button></h3>
-          <div class="painel" id="p-autoestima" role="region" aria-labelledby="b-autoestima"><div class="painel-in"><div class="painel-c"><p>A dificuldade de reconhecer o próprio valor pode dar lugar a uma percepção mais integrada, equilibrada e respeitosa sobre si através de um novo olhar.</p><a href="#contato" data-interesse="int-terapia" data-tema="autoestima">Conversar sobre isso <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div></div>
+          <div class="painel" id="p-autoestima" role="region" aria-labelledby="b-autoestima"><div class="painel-in"><div class="painel-c"><p>A dificuldade de reconhecer o próprio valor pode dar lugar a uma percepção mais integrada, equilibrada e respeitosa sobre si através de um novo olhar.</p><a href="https://wa.me/556185503200?text=Ol%C3%A1%2C%20Jully%21%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar%20sobre%20autoestima." target="_blank" rel="noopener">Conversar sobre isso <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div></div>
           <span class="mancha" aria-hidden="true"></span>
         </div>
         <div class="at" data-cor="226,206,196">
           <h3 class="at-h"><button type="button" class="at-cab" id="b-traumas" aria-expanded="false" aria-controls="p-traumas" data-cursor="abrir"><span class="nome">Traumas e experiências dolorosas</span><span class="mais" aria-hidden="true"></span></button></h3>
-          <div class="painel" id="p-traumas" role="region" aria-labelledby="b-traumas"><div class="painel-in"><div class="painel-c"><p>Experiências difíceis podem deixar marcas que repercutem no presente. Elaborá-las pode abrir espaço para novos significados e possibilidades de vida.</p><a href="#contato" data-interesse="int-terapia" data-tema="traumas e experiências dolorosas">Conversar sobre isso <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div></div>
+          <div class="painel" id="p-traumas" role="region" aria-labelledby="b-traumas"><div class="painel-in"><div class="painel-c"><p>Experiências difíceis podem deixar marcas que repercutem no presente. Elaborá-las pode abrir espaço para novos significados e possibilidades de vida.</p><a href="https://wa.me/556185503200?text=Ol%C3%A1%2C%20Jully%21%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar%20sobre%20traumas%20e%20experi%C3%AAncias%20dolorosas." target="_blank" rel="noopener">Conversar sobre isso <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div></div>
           <span class="mancha" aria-hidden="true"></span>
         </div>
       </div>
@@ -664,7 +615,7 @@ html.cine .passo.viva .broto { transform: scale(1) rotate(0deg); }
       <div class="ramo" id="ramo">
         <svg class="haste" viewBox="0 0 44 1000" preserveAspectRatio="none" aria-hidden="true"><path id="haste" pathLength="1" d="M22 0 C 38 120, 6 230, 22 340 S 38 560, 22 680 S 6 900, 22 1000"/></svg>
         <ol class="passos">
-          <li class="passo"><svg class="broto" aria-hidden="true"><use href="#i-folha"/></svg><span class="ordem">primeiro</span><h3>Uma mensagem</h3><p>Pelo formulário abaixo ou direto no WhatsApp. Pode ser curta, do jeito que der.</p></li>
+          <li class="passo"><svg class="broto" aria-hidden="true"><use href="#i-folha"/></svg><span class="ordem">primeiro</span><h3>Uma mensagem</h3><p>Direto no WhatsApp. Pode ser curta, do jeito que der.</p></li>
           <li class="passo"><svg class="broto" aria-hidden="true"><use href="#i-folha"/></svg><span class="ordem">depois</span><h3>Uma conversa inicial</h3><p>Para entender o que você busca, tirar dúvidas e combinar um horário.</p></li>
           <li class="passo"><svg class="broto" aria-hidden="true"><use href="#i-folha"/></svg><span class="ordem">então</span><h3>A primeira sessão</h3><p>No consultório da Asa Norte ou online, por videochamada. Em qualquer formato, um espaço reservado e tranquilo.</p></li>
           <li class="passo"><svg class="broto" aria-hidden="true"><use href="#i-folha"/></svg><span class="ordem">e daí em diante</span><h3>O caminho, no seu tempo</h3><p>A frequência e o ritmo são construídos junto com você.</p></li>
@@ -678,77 +629,16 @@ html.cine .passo.viva .broto { transform: scale(1) rotate(0deg); }
     <div class="wrap"><div class="papel grade">
       <div>
         <h2 data-split>Quando sentir que é hora, <em>vamos conversar</em>.</h2>
-        <p class="intro rv">Deixe seu nome e o que procura. A mensagem chega pronta no WhatsApp da Jully, e vocês combinam tudo por lá.</p>
+        <p class="intro rv">Mande uma mensagem pelo WhatsApp, do jeito que der. A Jully responde para tirar dúvidas e combinar o primeiro encontro, online ou no consultório.</p>
         <div class="canal rv"><div><small>WhatsApp</small><span class="v" id="numero">(61) 98550-3200</span></div><button class="acao" type="button" id="copiarNumero">Copiar</button></div>
         <div class="canal rv"><div><small>Instagram</small><span class="v">@jullypsiquearte</span></div><a class="acao" href="https://www.instagram.com/jullypsiquearte/" target="_blank" rel="noopener">Abrir</a></div>
         <div class="canal rv"><div><small>Consultório</small><span class="v">Arkamatra – Saúde Integral, Asa Norte</span></div><a class="acao" href="https://www.google.com/maps/search/?api=1&amp;query=Arkamatra%20Sa%C3%BAde%20Integral%20Bras%C3%ADlia" target="_blank" rel="noopener">Rota</a></div>
-        <div class="mapa rv" id="mapa"><a class="mapa-cartao" href="https://www.google.com/maps/search/?api=1&amp;query=Arkamatra%20Sa%C3%BAde%20Integral%20Bras%C3%ADlia" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg><strong>Arkamatra – Saúde Integral</strong><span>Asa Norte, Brasília</span><em>Abrir no Google Maps</em></a></div>
+        <a class="btn btn-cheio magnetico enviar rv" href="https://wa.me/556185503200?text=Ol%C3%A1%2C%20Jully%21%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Conversar no WhatsApp</a>
       </div>
 
-      <form class="form rv" id="formLead" novalidate>
-        <div class="form-cab">
-          <h3>Agende uma conversa</h3>
-          <p>Leva menos de um minuto. Suas respostas montam a mensagem no WhatsApp da Jully.</p>
-        </div>
-
-        <fieldset class="bloco">
-          <legend><span class="n">1</span>Seus dados</legend>
-          <div class="duo">
-            <div class="campo"><label for="nome">Seu nome</label><input id="nome" name="nome" autocomplete="name" placeholder="Como prefere ser chamado(a)" required></div>
-            <div class="campo"><label for="whats">WhatsApp com DDD</label><input id="whats" name="whats" type="tel" inputmode="tel" autocomplete="tel" placeholder="(61) 90000-0000" required></div>
-          </div>
-        </fieldset>
-
-        <fieldset class="bloco">
-          <legend><span class="n">2</span>Sobre o atendimento</legend>
-          <div class="pergunta">
-            <p class="q" id="q-para">Para quem é</p>
-            <div class="seg" role="radiogroup" aria-labelledby="q-para">
-              <label><input type="radio" name="para" id="para-mim" value="para mim" checked><span>Para mim</span></label>
-              <label><input type="radio" name="para" id="para-filho" value="para meu filho ou filha adolescente"><span>Filho ou filha</span></label>
-              <label><input type="radio" name="para" id="para-outra" value="para outra pessoa"><span>Outra pessoa</span></label>
-            </div>
-          </div>
-          <div class="pergunta">
-            <p class="q" id="q-int">Interesse</p>
-            <div class="seg seg-2" role="radiogroup" aria-labelledby="q-int">
-              <label><input type="radio" name="interesse" id="int-terapia" value="psicoterapia individual" checked><span>Psicoterapia</span></label>
-              <label><input type="radio" name="interesse" id="int-teen" value="psicoterapia para adolescente"><span>Adolescentes</span></label>
-              <label><input type="radio" name="interesse" id="int-grupo" value="psicoterapia em grupo"><span>Grupo</span></label>
-              <label><input type="radio" name="interesse" id="int-arte" value="arteterapia"><span>Arteterapia</span></label>
-            </div>
-          </div>
-          <div class="pergunta">
-            <p class="q" id="q-for">Formato</p>
-            <div class="seg" role="radiogroup" aria-labelledby="q-for">
-              <label><input type="radio" name="formato" id="for-presencial" value="presencial"><span>Presencial</span></label>
-              <label><input type="radio" name="formato" id="for-online" value="online"><span>Online</span></label>
-              <label><input type="radio" name="formato" id="for-qualquer" value="" checked><span>Tanto faz</span></label>
-            </div>
-          </div>
-          <div class="pergunta">
-            <p class="q" id="q-per">Melhor período para contato</p>
-            <div class="seg" role="radiogroup" aria-labelledby="q-per">
-              <label><input type="radio" name="periodo" id="per-manha" value="manhã"><span>Manhã</span></label>
-              <label><input type="radio" name="periodo" id="per-tarde" value="tarde" checked><span>Tarde</span></label>
-              <label><input type="radio" name="periodo" id="per-noite" value="noite"><span>Noite</span></label>
-            </div>
-          </div>
-        </fieldset>
-
-        <fieldset class="bloco">
-          <legend><span class="n">3</span>Se quiser, conte um pouco</legend>
-          <div class="campo"><label for="msg" class="sr">Mensagem opcional</label><textarea id="msg" name="msg" placeholder="Não precisa detalhar. Uma frase já ajuda."></textarea></div>
-        </fieldset>
-
-        <div class="form-pe">
-          <label class="aceite" for="aceite"><input type="checkbox" id="aceite" name="aceite"><span>Autorizo o uso destes dados apenas para que a Jully entre em contato comigo.</span></label>
-          <p class="erro" id="erro" role="alert"></p>
-          <a class="btn btn-cheio magnetico enviar" id="enviar" href="https://wa.me/556185503200" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg>Enviar pelo WhatsApp</a>
-          <p class="confirmacao" id="confirmacao" hidden></p>
-          <p class="nota">Abre o WhatsApp com a mensagem pronta. Se não abrir, <button type="button" id="copiarMsg">copie a mensagem</button> e envie para (61) 98550-3200.</p>
-        </div>
-      </form>
+      <div class="lado-mapa">
+        <div class="mapa rv" id="mapa"><a class="mapa-cartao" href="https://www.google.com/maps/search/?api=1&amp;query=Arkamatra%20Sa%C3%BAde%20Integral%20Bras%C3%ADlia" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg><strong>Arkamatra – Saúde Integral</strong><span>Asa Norte, Brasília</span><em>Abrir no Google Maps</em></a></div>
+      </div>
     </div>
     </div>
   </section>
@@ -774,9 +664,6 @@ html.cine .passo.viva .broto { transform: scale(1) rotate(0deg); }
 (function () {
   'use strict';
   var WHATS = '556185503200';
-  // No domínio próprio: endereço do serviço que guarda os contatos (Formspree, Google Apps Script…).
-  // Vazio = os contatos seguem apenas pelo WhatsApp.
-  var LEAD_ENDPOINT = '';
   var root = document.documentElement;
   var reduz = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var fino = window.matchMedia('(pointer: fine)').matches;
@@ -959,8 +846,6 @@ html.cine .passo.viva .broto { transform: scale(1) rotate(0deg); }
     // Revelações
     ST.batch('.rv', { start: 'top 88%', onEnter: function (els) { G.fromTo(els, { opacity: 0, y: 34 }, { opacity: 1, y: 0, duration: 1.2, ease: 'power3.out', stagger: .1, overwrite: true }); } });
     $$('.rv').forEach(function (el) { if (el.getBoundingClientRect().top > innerHeight) G.set(el, { opacity: 0 }); });
-    // Fios das credenciais
-    G.from('.credenciais .fio', { scaleX: 0, duration: 1.4, ease: 'expo.inOut', stagger: .12, scrollTrigger: { trigger: '#credenciais', start: 'top 80%' } });
     // Retrato
     G.fromTo('.moldura-foto', { clipPath: 'inset(100% 0% 0% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.8, ease: 'expo.out', scrollTrigger: { trigger: '#retrato', start: 'top 82%' } });
     G.fromTo('.moldura-foto img', { scale: 1.2, yPercent: 6 }, { scale: 1.02, yPercent: -3, ease: 'none', scrollTrigger: { trigger: '#retrato', start: 'top bottom', end: 'bottom top', scrub: true } });
@@ -1131,56 +1016,12 @@ html.cine .passo.viva .broto { transform: scale(1) rotate(0deg); }
     box.appendChild(f);
   })();
 
-  /* ---------- Formulário ---------- */
-  var form = $('#formLead'), enviar = $('#enviar'), erro = $('#erro'), conf = $('#confirmacao');
-  var nome = $('#nome'), whats = $('#whats'), msg = $('#msg'), aceite = $('#aceite');
-  function val(n) { var el = form.querySelector('input[name="' + n + '"]:checked'); return el ? el.value : ''; }
-  function mensagem() {
-    var t = 'Olá, Jully! Meu nome é ' + (nome.value.trim() || '...') + '. Gostaria de agendar uma conversa sobre ' + val('interesse') + ', ' + val('para') + '.';
-    if (val('formato')) t += ' Prefiro atendimento ' + val('formato') + '.';
-    if (val('periodo')) t += ' Melhor período para contato: ' + val('periodo') + '.';
-    if (whats.value.trim()) t += ' Meu WhatsApp: ' + whats.value.trim() + '.';
-    if (msg.value.trim()) t += '\n\n' + msg.value.trim();
-    return t;
-  }
-  function atualiza() { enviar.href = wa(mensagem()); }
-  whats.addEventListener('input', function () {
-    var d = whats.value.replace(/\D/g, '').slice(0, 11), f = d;
-    if (d.length > 2) f = '(' + d.slice(0, 2) + ') ' + d.slice(2);
-    if (d.length > 7) f = '(' + d.slice(0, 2) + ') ' + d.slice(2, d.length - 4) + '-' + d.slice(-4);
-    whats.value = f;
-  });
-  msg.addEventListener('input', function () { msg.dataset.auto = '0'; });
-  form.addEventListener('input', atualiza); form.addEventListener('change', atualiza); atualiza();
-  form.addEventListener('submit', function (e) { e.preventDefault(); });
-  function valida() {
-    var f = [], nOk = nome.value.trim().length >= 2, wOk = whats.value.replace(/\D/g, '').length >= 10;
-    if (!nOk) f.push('seu nome'); if (!wOk) f.push('um WhatsApp com DDD'); if (!aceite.checked) f.push('a autorização de contato');
-    nome.setAttribute('aria-invalid', nOk ? 'false' : 'true'); whats.setAttribute('aria-invalid', wOk ? 'false' : 'true');
-    erro.textContent = f.length ? 'Para continuar, preencha ' + f.join(', ').replace(/, ([^,]*)$/, ' e $1') + '.' : '';
-    return !f.length;
-  }
-  enviar.addEventListener('click', function (e) {
-    atualiza();
-    if (!valida()) { e.preventDefault(); return; }
-    if (LEAD_ENDPOINT) { try { fetch(LEAD_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ nome: nome.value.trim(), whatsapp: whats.value.trim(), para: val('para'), interesse: val('interesse'), formato: val('formato'), periodo: val('periodo'), mensagem: msg.value.trim(), origem: 'site', data: new Date().toISOString() }) }).catch(function () {}); } catch (er) {} }
-    conf.hidden = false; conf.textContent = 'Sua mensagem foi preparada no WhatsApp. Confira e toque em enviar por lá para a Jully receber.';
-  });
-  function copia(texto, btn, rotulo) {
-    function ok() { var o = btn.textContent; btn.textContent = rotulo; setTimeout(function () { btn.textContent = o; }, 2000); }
-    function falha() { if (btn.id === 'copiarNumero') { var r = document.createRange(); r.selectNodeContents($('#numero')); var s = getSelection(); s.removeAllRanges(); s.addRange(r); } else { erro.textContent = 'Não foi possível copiar automaticamente. Envie para (61) 98550-3200: ' + texto; } }
-    try { navigator.clipboard.writeText(texto).then(ok, falha); } catch (e) { falha(); }
-  }
-  $('#copiarNumero').addEventListener('click', function () { copia('(61) 98550-3200', this, 'Copiado'); });
-  $('#copiarMsg').addEventListener('click', function () { copia(mensagem(), this, 'mensagem copiada'); });
-  $$('[data-interesse]').forEach(function (a) {
-    a.addEventListener('click', function (e) {
-      e.preventDefault(); var id = a.getAttribute('data-interesse'); $('#' + id).checked = true;
-      if (id === 'int-teen') $('#para-filho').checked = true;
-      var tema = a.getAttribute('data-tema');
-      if (tema && (!msg.value.trim() || msg.dataset.auto === '1')) { msg.value = 'Gostaria de conversar sobre ' + tema + '.'; msg.dataset.auto = '1'; }
-      atualiza(); irPara('#contato'); setTimeout(function () { nome.focus({ preventScroll: true }); }, cine ? 1600 : 0);
-    });
+  /* ---------- Copiar número ---------- */
+  var botaoNum = $('#copiarNumero');
+  botaoNum.addEventListener('click', function () {
+    function ok() { botaoNum.textContent = 'Copiado'; setTimeout(function () { botaoNum.textContent = 'Copiar'; }, 2000); }
+    function falha() { var r = document.createRange(); r.selectNodeContents($('#numero')); var sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); }
+    try { navigator.clipboard.writeText('(61) 98550-3200').then(ok, falha); } catch (e) { falha(); }
   });
 })();
 </script>
