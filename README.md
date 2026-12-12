@@ -10,7 +10,7 @@ Uma página única em formato de storytelling, em tons de terra (terracota, arei
 - `logo/` — a assinatura "Jully Amorim" em SVG vetorial, nas cores lavanda, ameixa e branco.
 - `assets/fotos/` — retratos da Jully: `jully-retrato-abertura.jpg` (abertura), `jully-banquinho.jpg` (o encontro) e os retratos antigos.
 - `assets/ilustracoes/` — o beija-flor em aquarela da citação (`beija-flor-aquarela.jpg`) e as ilustrações da versão anterior (consultório, adolescentes, adultos, grupos, arteterapia).
-- `assets/elementos/` — ramo de eucalipto em aquarela com fundo transparente.
+- `assets/elementos/` — ramos de eucalipto em aquarela com fundo transparente: `ramo-eucalipto-a.png` e `ramo-eucalipto-b.png` (1000 px, nas cores da paleta, usados no fundo do site) e a folhagem antiga.
 - `brandbook/` — brandbook da marca (`brandbook.md`), diagnóstico das peças originais (`diagnostico.md`), tokens de cor, tipografia e espaçamento (`tokens.json`) e as peças de referência.
 
 ## Publicar no GitHub Pages
