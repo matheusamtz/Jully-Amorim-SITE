@@ -25,4 +25,4 @@ No domínio próprio (ou no GitHub Pages) o mapa do Google aparece embutido na s
 
 ## Dependências externas
 
-Carregadas por CDN: GSAP 3.12.5 + ScrollTrigger (cdnjs), Lenis 1.1.13 (jsDelivr) e as fontes Cormorant Garamond e Jost (Google Fonts). Sem elas o conteúdo aparece completo, porém sem animações.
+Carregadas por CDN: GSAP 3.12.5 + ScrollTrigger (cdnjs) e as fontes Cormorant Garamond e Jost (Google Fonts). Sem elas o conteúdo aparece completo, porém sem animações.
