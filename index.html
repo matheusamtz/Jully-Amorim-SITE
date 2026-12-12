@@ -220,28 +220,47 @@ html.cine .peso:not(.desenha) .seta path, html.cine .peso:not(.desenha) .sublinh
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* Deixe ir: escrever e ver a tinta se desfazer */
-.soltar { grid-column: 1 / -1; position: relative; display: grid; grid-template-columns: .95fr 1.05fr; gap: 18px clamp(40px, 6vw, 96px); align-items: end; margin-top: clamp(8px, 2vw, 22px); padding-top: clamp(26px, 3.4vw, 42px); border-top: 1px solid rgba(162,84,58,.18); }
+.soltar { grid-column: 1 / -1; position: relative; display: grid; grid-template-columns: .7fr 1.3fr; gap: 18px clamp(40px, 6vw, 96px); align-items: end; margin-top: clamp(8px, 2vw, 22px); padding-top: clamp(26px, 3.4vw, 42px); border-top: 1px solid rgba(162,84,58,.18); }
+.soltar::before { content: ""; position: absolute; z-index: -1; inset: -16% -8% -20%; pointer-events: none;
+  background: radial-gradient(closest-side at 66% 55%, rgba(232,196,176,.42), rgba(232,196,176,0)), radial-gradient(closest-side at 20% 42%, rgba(236,214,182,.3), rgba(236,214,182,0)); }
+.soltar { isolation: isolate; padding-block: clamp(36px, 4.4vw, 58px) clamp(8px, 1.4vw, 16px); }
 .soltar-txt { display: grid; gap: 8px; }
-.soltar h3 { font-size: clamp(30px, 3vw, 42px); font-weight: 500; color: var(--fg); }
-.soltar h3 em { font-weight: 500; }
+.soltar h3 { font-size: clamp(38px, 4.2vw, 58px); font-weight: 500; color: var(--fg); }
+.soltar h3 em { font-weight: 500; position: relative; white-space: nowrap; }
+html.cine .soltar:not(.desenha) .sublinha path { stroke-dashoffset: 1; }
+.soltar .sublinha path { transition-delay: .2s; }
 .soltar h3 em { font-style: italic; color: var(--acento); }
-.soltar-txt p { color: var(--fg2); max-width: 40ch; }
-.soltar-linha { position: relative; display: flex; align-items: flex-end; gap: 16px; }
-.soltar input { flex: 1; min-width: 0; font-family: var(--f-titulo); font-style: italic; font-size: clamp(22px, 2.1vw, 28px); color: var(--fg); background: transparent; border: 0; border-bottom: 1px solid rgba(58,42,35,.3); border-radius: 0; padding: 6px 2px 8px; transition: border-color .25s var(--ease), opacity .3s var(--ease); }
+.soltar-txt p { color: var(--fg2); max-width: 40ch; font-size: clamp(17px, 1.4vw, 19px); }
+.soltar-linha { position: relative; display: flex; align-items: flex-end; gap: 18px; }
+.campo-pesa { position: relative; flex: 1; min-width: 0; }
+.soltar input { display: block; width: 100%; min-width: 0; caret-color: var(--acento); font-family: var(--f-titulo); font-style: italic; font-size: clamp(24px, 2.5vw, 32px); color: var(--fg); background: transparent; border: 0; border-bottom: 1px solid rgba(58,42,35,.3); border-radius: 0; padding: 6px 2px 8px; transition: border-color .25s var(--ease), opacity .3s var(--ease); }
 .soltar input::placeholder { color: #75604f; }
-.soltar input:focus { outline: none; border-bottom-color: var(--acento); }
+.soltar input:focus { outline: none; }
+.traco { position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--acento); transform: scaleX(0); transform-origin: left; transition: transform .5s var(--ease); pointer-events: none; }
+.campo-pesa:focus-within .traco { transform: scaleX(1); }
+.soltar.convite .traco { animation: convite 1.8s var(--ease) 1; }
+@keyframes convite { 0% { transform: scaleX(0); opacity: 1; } 45% { transform: scaleX(1); opacity: 1; } 100% { transform: scaleX(1); opacity: 0; } }
 .soltar input.vazio { opacity: 0; }
-.soltar .btn { padding: 13px 24px; flex: none; }
+.soltar .btn { padding: 15px 30px; font-size: 16px; flex: none; }
+.btn-tinta { background: var(--acento); color: var(--papel-elev); border-color: var(--acento); transition: opacity .25s var(--ease), scale .16s var(--ease); }
+.btn-tinta::after { background: var(--acento-fundo); }
+.btn-tinta[disabled] { opacity: .42; cursor: default; }
+.btn-tinta[disabled]::after { display: none; }
+.btn-tinta[disabled]:active { scale: 1; }
+.btn-tinta svg { width: 18px; height: 18px; }
 .tinta { position: absolute; left: -40px; right: -40px; bottom: -30px; height: 280px; width: calc(100% + 80px); pointer-events: none; }
-.soltar-nota { grid-column: 2; font-size: 13.5px; color: var(--fg2); }
+.soltar-nota { grid-column: 2; display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--fg2); }
+.soltar-nota svg { flex: none; color: var(--acento); }
 .soltar-depois { grid-column: 2; font-family: var(--f-titulo); font-style: italic; font-size: clamp(20px, 1.8vw, 24px); color: var(--fg); min-height: 1.4em; opacity: 0; transform: translateY(8px); transition: opacity .8s var(--ease), transform .8s var(--ease); }
 .soltar-depois.ve { opacity: 1; transform: none; }
-.soltar-depois a { color: var(--acento); text-underline-offset: 4px; }
+.soltar-depois .btn { margin-top: 14px; font-family: var(--f-texto); font-style: normal; }
+.soltar-depois { display: grid; justify-items: start; }
 @media (max-width: 900px) {
   .soltar { order: 4; grid-template-columns: 1fr; }
   .soltar-nota, .soltar-depois { grid-column: 1; }
 }
-@media (max-width: 560px) { .soltar-linha { flex-direction: column; align-items: stretch; } .soltar .btn { align-self: flex-start; } }
+@media (max-width: 560px) { .soltar-linha { flex-direction: column; align-items: stretch; } .soltar .btn { width: 100%; } .soltar-depois .btn { width: auto; } }
+@media (prefers-reduced-motion: reduce) { .soltar.convite .traco { animation: none; } .traco { transition: none; } }
 
 /* 3 · O encontro */
 .encontro { padding-block: clamp(90px, 13vw, 180px) clamp(60px, 8vw, 110px); }
@@ -558,16 +577,16 @@ html.cine .passo.viva .broto { transform: scale(1) rotate(0deg); }
       </ul>
       <form class="soltar" id="soltar" autocomplete="off">
         <div class="soltar-txt">
-          <h3>Se quiser, <em>deixe ir</em>.</h3>
+          <h3>Se quiser, <em>deixe ir<svg class="sublinha" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 13 C 70 4, 150 18, 296 7"/></svg></em>.</h3>
           <p>Escreva o que está pesando agora. Quando soltar, a tinta se desfaz no papel.</p>
         </div>
         <div class="soltar-linha">
           <label class="sr" for="pesa">O que está pesando</label>
-          <input id="pesa" name="pesa" maxlength="90" placeholder="Hoje, o que pesa é…" enterkeyhint="done">
-          <button class="btn btn-fio" type="submit">Deixar ir</button>
+          <div class="campo-pesa"><input id="pesa" name="pesa" maxlength="90" placeholder="Hoje, o que pesa é…" enterkeyhint="done"><span class="traco" aria-hidden="true"></span></div>
+          <button class="btn btn-tinta" type="submit" disabled>Deixar ir</button>
           <canvas class="tinta" id="tinta" aria-hidden="true"></canvas>
         </div>
-        <p class="soltar-nota">Nada do que você escreve aqui é salvo nem enviado. Fica só entre você e a página.</p>
+        <p class="soltar-nota"><svg width="15" height="15" aria-hidden="true"><use href="#i-lock"/></svg>Nada do que você escreve aqui é salvo nem enviado. Fica só entre você e a página.</p>
         <p class="soltar-depois" id="soltarDepois" role="status" aria-live="polite"></p>
       </form>
     </div></div>
@@ -1137,15 +1156,26 @@ html.cine .passo.viva .broto { transform: scale(1) rotate(0deg); }
       t0 = performance.now(); quadro.u = 0;
       if (!rodando) { rodando = true; requestAnimationFrame(quadro); }
     }
+    var botao = form.querySelector('button[type=submit]');
+    inp.addEventListener('input', function () { botao.disabled = !inp.value.trim(); });
+    // convite único: ~2,5 s depois de a seção aparecer, a linha do campo respira uma vez
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (es) {
+        if (!es[0].isIntersecting) return; io.disconnect();
+        form.classList.add('desenha');
+        if (!reduz) setTimeout(function () { if (document.activeElement !== inp && !inp.value) form.classList.add('convite'); }, 2500);
+      }, { threshold: .5 });
+      io.observe(form);
+    } else form.classList.add('desenha');
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var texto = inp.value.trim(); if (!texto) { inp.focus(); return; }
       depois.classList.remove('ve');
       if (reduz) { inp.value = ''; }
       else { solta(texto); inp.value = ''; inp.classList.add('vazio'); setTimeout(function () { inp.classList.remove('vazio'); }, 1600); }
-      inp.blur();
+      inp.blur(); botao.disabled = true;
       setTimeout(function () {
-        depois.innerHTML = 'Isso não precisa ficar só com você. Quando quiser conversar, <a href="https://wa.me/556185503200?text=Ol%C3%A1%2C%20Jully%21%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener">estou aqui</a>.';
+        depois.innerHTML = '<span>Isso não precisa ficar só com você.</span><a class="btn btn-tinta" href="https://wa.me/556185503200?text=Ol%C3%A1%2C%20Jully%21%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Conversar comigo no WhatsApp</a>';
         depois.classList.add('ve');
       }, reduz ? 200 : 1900);
     });
