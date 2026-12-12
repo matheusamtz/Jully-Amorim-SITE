@@ -19,6 +19,12 @@ Uma página única em formato de storytelling, em tons de terra (terracota, arei
 2. O site fica disponível em `https://matheusamtz.github.io/Jully-Amorim-SITE/`.
 3. Para usar o domínio `jullypsicologia.com.br`, adicione-o em **Custom domain** e aponte o DNS para o GitHub Pages.
 
+## Prévia de link e Google
+
+- `assets/og-jully.jpg` é a imagem que aparece quando o link é colado no WhatsApp, Instagram ou Facebook.
+- `favicon.svg` e `apple-touch-icon.png` são o ícone da aba e o da tela inicial do celular.
+- O endereço usado nas tags é `https://jully-amorim.vercel.app/`. Ao trocar para um domínio próprio, substitua esse endereço no `index.html` (busque por `vercel.app`).
+
 ## Mapa do consultório
 
 No domínio próprio (ou no GitHub Pages) o mapa do Google aparece embutido na seção de contato. Em pré-visualizações que bloqueiam iframes externos, fica no lugar um cartão com o link para o Google Maps.
