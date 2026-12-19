@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://jully-amorim.vercel.app/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://www.jullyamorim.com.br/</loc>
+    <lastmod>2026-12-18</lastmod>
     <image:image>
-      <image:loc>https://jully-amorim.vercel.app/assets/og-jully.jpg</image:loc>
+      <image:loc>https://www.jullyamorim.com.br/assets/og-jully.jpg</image:loc>
     </image:image>
   </url>
 </urlset>

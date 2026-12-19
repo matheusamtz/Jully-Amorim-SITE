@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jully-amorim.vercel.app/sitemap.xml
+Sitemap: https://www.jullyamorim.com.br/sitemap.xml
